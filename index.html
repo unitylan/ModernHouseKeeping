@@ -13,7 +13,7 @@
             --green-light: #34d399;
             --grey-dark: #374151;
             --grey-medium: #6b7280;
-            --grey-light: #f3f4f6;
+            --grey-light: #f3f4f6f5;
         }
 
         /* Hide scrollbar but keep scrolling */
@@ -81,26 +81,55 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
-            <!-- Left Content -->
-            <div class="text-left">
-                <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
-                    Professional Cleaning Services
-                </h1>
-                <p class="text-xl md:text-2xl text-gray-600 mb-8">
-                    Transform your space with our expert housekeeping solutions
-                </p>
+<!-- Left Content (Conversion Focused) -->
+<div class="text-left max-w-xl">
 
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="book.html"
-                       class="bg-green-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition">
-                        <i class="fas fa-calendar-check mr-2"></i>Book a Service
-                    </a>
-                    <a href="pricing.html"
-                       class="border-2 border-green-600 text-green-600 px-8 py-3 rounded-lg font-semibold hover:bg-green-600 hover:text-white transition">
-                        <i class="fas fa-tags mr-2"></i>View Pricing
-                    </a>
-                </div>
-            </div>
+    <!-- Eyebrow -->
+    <span class="inline-block text-green-600 font-semibold uppercase tracking-wider mb-4">
+        Trusted Professional Cleaning
+    </span>
+
+    <!-- Headline -->
+    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+        A Spotless Space,<br>
+        Without the Stress
+    </h1>
+
+    <!-- Subheading -->
+    <p class="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
+        Reliable, eco-friendly cleaning services for
+        <strong class="text-gray-800 font-semibold">homes & businesses</strong>.
+        Book once-off or recurring cleans with confidence.
+    </p>
+
+<!-- Primary CTA -->
+<div class="flex flex-col sm:flex-row gap-4 mb-6">
+    <!-- Primary -->
+    <a href="book.html"
+       class="inline-flex items-center justify-center bg-green-600 text-white
+              px-10 py-4 rounded-xl font-semibold text-lg
+              hover:bg-green-700 active:bg-green-800
+              transition-all duration-200
+              shadow-lg shadow-green-600/25
+              focus:outline-none focus:ring-4 focus:ring-green-300">
+        <i class="fas fa-calendar-check mr-2"></i>
+        Book Your Cleaning
+    </a>
+
+    <!-- Secondary (same size) -->
+    <a href="pricing.html"
+       class="inline-flex items-center justify-center border-2 border-green-600
+              text-green-700 px-10 py-4 rounded-xl font-semibold text-lg
+              hover:bg-green-600 hover:text-white
+              transition-all duration-200
+              focus:outline-none focus:ring-4 focus:ring-green-300">
+        View Pricing →
+    </a>
+</div>
+
+
+</div>
+
 
             <!-- Right Image Grid -->
             <div class="relative grid grid-cols-2 gap-4">
@@ -131,23 +160,160 @@
     </div>
 </section>
 
-<!-- Info Strip -->
-<section class="bg-green-50 py-4">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-wrap justify-between items-center text-center text-grey-700 font-semibold text-sm sm:text-base">
-            <span class="flex-1 sm:flex-none sm:mx-2 mb-2 sm:mb-0">Eco-Friendly Products</span>
-            <div class="hidden sm:block border-l border-black mx-2 h-4"></div>
-            <span class="flex-1 sm:flex-none sm:mx-2 mb-2 sm:mb-0">Trained Professionals</span>
-            <div class="hidden sm:block border-l border-black mx-2 h-4"></div>
-            <span class="flex-1 sm:flex-none sm:mx-2 mb-2 sm:mb-0">Reliable & Timely</span>
-            <div class="hidden sm:block border-l border-black mx-2 h-4"></div>
-            <span class="flex-1 sm:flex-none sm:mx-2 mb-2 sm:mb-0">Satisfaction Guaranteed</span>
+<section
+    class="relative min-h-[700px] flex items-center bg-scroll md:bg-fixed bg-center bg-cover"
+    style="background-image: url('images/hero4.jpg');"
+>
+
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <!-- Gradient Depth -->
+    <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+
+    <!-- Content -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div
+            class="max-w-xl bg-white/10 backdrop-blur-lg
+                   p-10 md:p-12 rounded-3xl
+                   border border-white/20 shadow-2xl"
+        >
+
+            <!-- Section Label -->
+            <span class="inline-flex items-center gap-2 text-green-400 font-semibold uppercase tracking-widest mb-6">
+                <span class="w-8 h-[2px] bg-green-400"></span>
+                About Us
+            </span>
+
+            <!-- Headline -->
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+                Trusted Cleaning,<br>
+                Done the Right Way
+            </h2>
+
+            <!-- Core Statement -->
+            <p class="text-lg text-gray-200 leading-relaxed mb-8">
+                Modern Housekeeping delivers reliable, detail-focused cleaning
+                services designed to create healthier, more comfortable spaces.
+                We believe consistency, care, and professionalism make all the difference.
+            </p>
+
+            <!-- Key Pillars -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-10">
+
+                <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                    <p class="text-gray-200 text-sm leading-relaxed">
+                        Trained professionals who respect your space and time
+                    </p>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                    <p class="text-gray-200 text-sm leading-relaxed">
+                        Eco-friendly products safe for families and workplaces
+                    </p>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                    <p class="text-gray-200 text-sm leading-relaxed">
+                        Clear communication and dependable scheduling
+                    </p>
+                </div>
+
+                <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                    <p class="text-gray-200 text-sm leading-relaxed">
+                        Consistent results you can see and feel
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- CTA -->
+            <a href="about.html"
+               class="inline-flex items-center gap-3 text-white font-semibold
+                      px-7 py-3 rounded-xl
+                      border border-white/30
+                      hover:bg-white hover:text-black transition">
+                Learn More About Our Team
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
         </div>
+    </div>
+
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="py-20 bg-grey-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Top Row: Heading + Stats -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-16">
+
+            <!-- Left Heading -->
+            <div>
+                <h2 class="text-4xl font-bold text-grey-dark mb-4">
+                    Why Choose Us
+                </h2>
+                <p class="text-grey-medium max-w-md">
+                    Trusted by homeowners and businesses for reliable,
+                    high-quality cleaning services delivered with care.
+                </p>
+            </div>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Card -->
+            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition text-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5">
+                    <i class="fas fa-shield-alt text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-grey-dark mb-3">
+                    Insured & Bonded
+                </h3>
+                <p class="text-grey-medium">
+                    Fully licensed, insured, and bonded for your peace of mind.
+                </p>
+            </div>
+
+            <!-- Card -->
+            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition text-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5">
+                    <i class="fas fa-users text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-grey-dark mb-3">
+                    Expert Team
+                </h3>
+                <p class="text-grey-medium">
+                    Skilled professionals committed to quality and consistency.
+                </p>
+            </div>
+
+            <!-- Card -->
+            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition text-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5">
+                    <i class="fas fa-leaf text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-grey-dark mb-3">
+                    Eco-Friendly
+                </h3>
+                <p class="text-grey-medium">
+                    Safe, environmentally conscious products for healthier spaces.
+                </p>
+            </div>
+
+        </div>
+
     </div>
 </section>
 
 <!-- Services Slider -->
-<section class="py-20  overflow-hidden">
+<section class="py-20 bg-[#f3f4f6f5] overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
@@ -257,142 +423,6 @@
                 </div>
             </div>
         </div>
-    </div>
-</section>
-
-<!-- About Us Parallax Section -->
-<section
-    class="relative min-h-[520px] flex items-center bg-scroll md:bg-fixed bg-center bg-cover"
-    style="background-image: url('images/hero4.jpg');"
->
-
-    <!-- Dark Overlay -->
-    <div class="absolute inset-0 bg-black/50"></div>
-
-    <!-- Subtle Gradient for Depth -->
-    <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/20"></div>
-
-    <!-- Content -->
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div
-            class="max-w-2xl bg-white/10 backdrop-blur-md p-10 rounded-3xl
-                   border border-white/20 shadow-xl"
-        >
-            <span class="inline-block text-green-400 font-semibold uppercase tracking-widest mb-3">
-                Who We Are
-            </span>
-
-            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
-                Cleaning with Care,<br class="hidden sm:block">
-                Quality & Consistency
-            </h2>
-
-            <p class="text-lg text-gray-200 mb-5 leading-relaxed">
-                We are a professional cleaning company dedicated to creating
-                healthier, spotless environments for homes and businesses.
-                Every space we clean is treated with care, precision, and
-                respect.
-            </p>
-
-            <p class="text-lg text-gray-200 mb-8 leading-relaxed">
-                Our trained team uses proven cleaning methods, eco-friendly
-                products, and attention to detail to deliver results you can
-                see and feel — every single time.
-            </p>
-
-            <!-- CTA -->
-            <a href="about.html"
-               class="inline-flex items-center gap-2 text-white
-                      px-6 py-3 rounded-lg font-semibold
-                      transition">
-                Learn More About Us
-                <i class="fas fa-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-
-</section>
-
-<!-- Why Choose Us Section -->
-<section class="py-20 bg-grey-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        <!-- Top Row: Heading + Stats -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-16">
-
-            <!-- Left Heading -->
-            <div>
-                <h2 class="text-4xl font-bold text-grey-dark mb-4">
-                    Why Choose Us
-                </h2>
-                <p class="text-grey-medium max-w-md">
-                    Trusted by homeowners and businesses for reliable,
-                    high-quality cleaning services delivered with care.
-                </p>
-            </div>
-
-            <!-- Right Stats -->
-            <div class="grid grid-cols-3 gap-6 text-center lg:text-right">
-                <div class="bg-white p-6 rounded-2xl border border-gray-200">
-                    <h3 class="text-3xl font-bold text-green-600 mb-1">5+</h3>
-                    <p class="text-sm text-grey-medium">Years Experience</p>
-                </div>
-                <div class="bg-white p-6 rounded-2xl border border-gray-200">
-                    <h3 class="text-3xl font-bold text-green-600 mb-1">1K+</h3>
-                    <p class="text-sm text-grey-medium">Happy Clients</p>
-                </div>
-                <div class="bg-white p-6 rounded-2xl border border-gray-200">
-                    <h3 class="text-3xl font-bold text-green-600 mb-1">100%</h3>
-                    <p class="text-sm text-grey-medium">Satisfaction</p>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Feature Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-
-            <!-- Card -->
-            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition text-center">
-                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5">
-                    <i class="fas fa-shield-alt text-green-600 text-2xl"></i>
-                </div>
-                <h3 class="text-xl font-semibold text-grey-dark mb-3">
-                    Insured & Bonded
-                </h3>
-                <p class="text-grey-medium">
-                    Fully licensed, insured, and bonded for your peace of mind.
-                </p>
-            </div>
-
-            <!-- Card -->
-            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition text-center">
-                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5">
-                    <i class="fas fa-users text-green-600 text-2xl"></i>
-                </div>
-                <h3 class="text-xl font-semibold text-grey-dark mb-3">
-                    Expert Team
-                </h3>
-                <p class="text-grey-medium">
-                    Skilled professionals committed to quality and consistency.
-                </p>
-            </div>
-
-            <!-- Card -->
-            <div class="bg-white p-8 rounded-2xl border border-gray-200 hover:shadow-lg transition text-center">
-                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5">
-                    <i class="fas fa-leaf text-green-600 text-2xl"></i>
-                </div>
-                <h3 class="text-xl font-semibold text-grey-dark mb-3">
-                    Eco-Friendly
-                </h3>
-                <p class="text-grey-medium">
-                    Safe, environmentally conscious products for healthier spaces.
-                </p>
-            </div>
-
-        </div>
-
     </div>
 </section>
 
